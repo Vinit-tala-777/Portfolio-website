@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+/project_detail.zip
+/video_frames_24fps_png.zip
